@@ -1,6 +1,6 @@
 MUST HAVE
 * ~~add categorical theme for building types~~
-* add legend
+* ~~add legend~~
 * feedback button
 * add zones with year slider
 * add list of scenarios in dropdown menu
