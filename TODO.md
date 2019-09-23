@@ -11,6 +11,7 @@ NICE TO HAVE
 * highlight active circle
 * ~~disable / enable labels and labels over shapes~~
 * add city outlines
+* check on mobile
 
 NEXT STEPS NEW DATA
 * add other shape totals like cities
