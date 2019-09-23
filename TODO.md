@@ -9,7 +9,7 @@ NICE TO HAVE
 * ~~change size of circles as you zoom in and out~~
 * change basemap
 * highlight active circle
-* disable / enable labels and labels over shapes
+* ~~disable / enable labels and labels over shapes~~
 * add city outlines
 
 NEXT STEPS NEW DATA
