@@ -1,12 +1,12 @@
 MUST HAVE
 * ~~add categorical theme for building types~~
-* change size of circles as you zoom in and out
 * add legend
 * feedback button
 * add zones with year slider
 * add list of scenarios in dropdown menu
 
 NICE TO HAVE
+* change size of circles as you zoom in and out
 * change basemap
 * highlight active circle
 * disable / enable labels and labels over shapes
