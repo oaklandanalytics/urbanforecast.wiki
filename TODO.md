@@ -6,7 +6,7 @@ MUST HAVE
 * add list of scenarios in dropdown menu
 
 NICE TO HAVE
-* change size of circles as you zoom in and out
+* ~~change size of circles as you zoom in and out~~
 * change basemap
 * highlight active circle
 * disable / enable labels and labels over shapes
