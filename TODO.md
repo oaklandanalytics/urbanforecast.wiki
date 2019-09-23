@@ -1,5 +1,6 @@
 MUST HAVE
-* add categorical theme for building types
+* ~~add categorical theme for building types~~
+* change size of circles as you zoom in and out
 * add legend
 * feedback button
 * add zones with year slider
