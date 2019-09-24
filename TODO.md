@@ -7,7 +7,7 @@ MUST HAVE
 
 NICE TO HAVE
 * ~~change size of circles as you zoom in and out~~
-* change basemap
+* ~~change basemap~~
 * highlight active circle
 * ~~disable / enable labels and labels over shapes~~
 * add city outlines
