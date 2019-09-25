@@ -10,7 +10,7 @@ NICE TO HAVE
 * ~~change basemap~~
 * highlight active circle
 * ~~disable / enable labels and labels over shapes~~
-* add city outlines
+* ~~add city outlines~~
 * check on mobile
 
 NEXT STEPS NEW DATA
