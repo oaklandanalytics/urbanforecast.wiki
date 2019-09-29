@@ -13,7 +13,7 @@ NICE TO HAVE
 * ~~add city outlines~~
 * ~~check on mobile~~
 * ~~randomize color schemes~~
-* highlight active circle
+* ~~highlight active circle~~
 * ~~hover to show the actual value~~
 
 NEXT STEPS NEW DATA
