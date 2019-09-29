@@ -23,6 +23,4 @@ NEXT STEPS NEW DATA
 * add networks
 
 NEXT STEPS FEATURES
-* tables
-* filters
 * double map
