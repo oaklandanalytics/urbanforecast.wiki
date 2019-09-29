@@ -4,6 +4,7 @@ MUST HAVE
 * feedback button
 * ~~add zones with year slider~~
 * add list of scenarios in dropdown menu
+* indicate SDEM
 
 NICE TO HAVE
 * ~~change size of circles as you zoom in and out~~
@@ -13,7 +14,7 @@ NICE TO HAVE
 * ~~check on mobile~~
 * ~~randomize color schemes~~
 * highlight active circle
-* hover to show the actual value
+* ~~hover to show the actual value~~
 
 NEXT STEPS NEW DATA
 * add other shape totals like cities
