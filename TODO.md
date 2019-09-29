@@ -4,7 +4,8 @@ MUST HAVE
 * feedback button
 * ~~add zones with year slider~~
 * add list of scenarios in dropdown menu
-* indicate SDEM, find large projects
+* ~~indicate SDEM~~
+* find large projects
 
 NICE TO HAVE
 * ~~change size of circles as you zoom in and out~~
