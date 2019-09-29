@@ -12,6 +12,7 @@ NICE TO HAVE
 * ~~disable / enable labels and labels over shapes~~
 * ~~add city outlines~~
 * check on mobile
+* hover to show the actual value
 
 NEXT STEPS NEW DATA
 * add other shape totals like cities
