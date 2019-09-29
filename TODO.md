@@ -11,7 +11,7 @@ NICE TO HAVE
 * ~~disable / enable labels and labels over shapes~~
 * ~~add city outlines~~
 * ~~check on mobile~~
-* randomize color schemes
+* ~~randomize color schemes~~
 * highlight active circle
 * hover to show the actual value
 
