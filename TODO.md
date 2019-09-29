@@ -2,7 +2,7 @@ MUST HAVE
 * ~~add categorical theme for building types~~
 * ~~add legend~~
 * feedback button
-* add zones with year slider
+* ~~add zones with year slider~~
 * add list of scenarios in dropdown menu
 
 NICE TO HAVE
@@ -11,6 +11,7 @@ NICE TO HAVE
 * ~~disable / enable labels and labels over shapes~~
 * ~~add city outlines~~
 * ~~check on mobile~~
+* randomize color schemes
 * highlight active circle
 * hover to show the actual value
 
