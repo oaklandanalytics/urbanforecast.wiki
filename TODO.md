@@ -6,6 +6,10 @@ MUST HAVE
 * add list of scenarios in dropdown menu
 * ~~indicate SDEM~~
 * ~~find large projects~~
+* 3 things with the res units filters
+  * impossible filter combinations (high filters less than low filter etc)
+  * hover over filtered parcels
+  * increase the circle size when there are fewer parcels
 
 NICE TO HAVE
 * ~~change size of circles as you zoom in and out~~
