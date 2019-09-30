@@ -27,4 +27,4 @@ NEXT STEPS NEW DATA
 * add networks
 
 NEXT STEPS FEATURES
-* double map
+* scenario comparison / double map
