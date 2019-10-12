@@ -4,9 +4,9 @@ MUST HAVE
 * feedback button
 * ~~add zones with year slider~~
 * add list of scenarios in dropdown menu
+* add link to scenario and custom url
 * ~~indicate SDEM~~
 * ~~find large projects~~
-* circles sizes are awfully small (go back to scaling the radius?)
 
 NICE TO HAVE
 * ~~change size of circles as you zoom in and out~~
