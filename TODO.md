@@ -3,8 +3,7 @@ MUST HAVE
 * ~~add legend~~
 * feedback button
 * ~~add zones with year slider~~
-* add list of scenarios in dropdown menu
-* add a spinner when loading
+* ~~add list of scenarios in dropdown menu~~
 * add link to scenario and custom url
 * ~~indicate SDEM~~
 * ~~find large projects~~
